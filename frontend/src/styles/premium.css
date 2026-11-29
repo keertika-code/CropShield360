@@ -1,0 +1,231 @@
+/* =====================================================================
+   CropShield 360 — "Kharif" premium design layer
+   Soil-dark forest greens, harvest gold, warm cream surfaces.
+   Tailwind palette families used across the app (blue/indigo/violet/
+   purple/sky/cyan) are remapped here so every page inherits the brand.
+   ===================================================================== */
+@theme {
+  --font-sans: "Manrope", "Hind", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+
+  /* blue → forest */
+  --color-blue-50: oklch(0.97 0.02 150);
+  --color-blue-100: oklch(0.94 0.04 150);
+  --color-blue-200: oklch(0.88 0.07 150);
+  --color-blue-300: oklch(0.8 0.1 152);
+  --color-blue-400: oklch(0.7 0.13 153);
+  --color-blue-500: oklch(0.6 0.13 154);
+  --color-blue-600: oklch(0.5 0.115 155);
+  --color-blue-700: oklch(0.43 0.1 156);
+  --color-blue-800: oklch(0.36 0.08 157);
+  --color-blue-900: oklch(0.29 0.06 158);
+  --color-blue-950: oklch(0.21 0.045 160);
+
+  /* indigo → deep pine */
+  --color-indigo-50: oklch(0.97 0.015 160);
+  --color-indigo-100: oklch(0.93 0.03 160);
+  --color-indigo-200: oklch(0.86 0.05 160);
+  --color-indigo-300: oklch(0.76 0.07 162);
+  --color-indigo-400: oklch(0.64 0.09 163);
+  --color-indigo-500: oklch(0.54 0.09 164);
+  --color-indigo-600: oklch(0.44 0.08 165);
+  --color-indigo-700: oklch(0.37 0.07 166);
+  --color-indigo-800: oklch(0.3 0.055 167);
+  --color-indigo-900: oklch(0.24 0.045 168);
+  --color-indigo-950: oklch(0.18 0.035 170);
+
+  /* violet + purple → harvest gold */
+  --color-violet-50: oklch(0.98 0.02 85);
+  --color-violet-100: oklch(0.95 0.045 85);
+  --color-violet-200: oklch(0.9 0.08 83);
+  --color-violet-300: oklch(0.84 0.11 80);
+  --color-violet-400: oklch(0.77 0.13 75);
+  --color-violet-500: oklch(0.7 0.14 70);
+  --color-violet-600: oklch(0.62 0.13 66);
+  --color-violet-700: oklch(0.52 0.11 62);
+  --color-violet-800: oklch(0.43 0.09 60);
+  --color-violet-900: oklch(0.35 0.07 58);
+  --color-violet-950: oklch(0.25 0.05 56);
+  --color-purple-50: oklch(0.98 0.02 85);
+  --color-purple-100: oklch(0.95 0.045 85);
+  --color-purple-200: oklch(0.9 0.08 83);
+  --color-purple-300: oklch(0.84 0.11 80);
+  --color-purple-400: oklch(0.77 0.13 75);
+  --color-purple-500: oklch(0.7 0.14 70);
+  --color-purple-600: oklch(0.62 0.13 66);
+  --color-purple-700: oklch(0.52 0.11 62);
+  --color-purple-800: oklch(0.43 0.09 60);
+  --color-purple-900: oklch(0.35 0.07 58);
+  --color-purple-950: oklch(0.25 0.05 56);
+  --color-fuchsia-500: oklch(0.7 0.14 70);
+  --color-fuchsia-600: oklch(0.62 0.13 66);
+
+  /* sky + cyan → monsoon teal */
+  --color-sky-50: oklch(0.97 0.02 195);
+  --color-sky-100: oklch(0.94 0.04 195);
+  --color-sky-200: oklch(0.88 0.06 195);
+  --color-sky-300: oklch(0.8 0.08 196);
+  --color-sky-400: oklch(0.72 0.1 197);
+  --color-sky-500: oklch(0.63 0.1 198);
+  --color-sky-600: oklch(0.54 0.09 199);
+  --color-sky-700: oklch(0.46 0.08 200);
+  --color-sky-800: oklch(0.38 0.065 201);
+  --color-sky-900: oklch(0.31 0.05 202);
+  --color-sky-950: oklch(0.22 0.04 204);
+
+  /* slate → warm stone so neutrals feel earthy, not corporate */
+  --color-slate-50: oklch(0.977 0.008 85);
+  --color-slate-100: oklch(0.955 0.011 85);
+  --color-slate-200: oklch(0.915 0.014 85);
+  --color-slate-300: oklch(0.85 0.016 85);
+  --color-slate-400: oklch(0.7 0.018 90);
+  --color-slate-500: oklch(0.56 0.02 100);
+  --color-slate-600: oklch(0.45 0.02 110);
+  --color-slate-700: oklch(0.37 0.02 130);
+  --color-slate-800: oklch(0.28 0.02 145);
+  --color-slate-900: oklch(0.21 0.02 150);
+  --color-slate-950: oklch(0.15 0.018 155);
+}
+
+:root {
+  --app-bg: #f6f2e8; --surface: #fffdf8; --ink: #1b231d; --csm: #6b6f60; --line: #e7e0cf; --brand: #1f7a4d;
+  --cs-brand: #1f7a4d; --cs-brand-dark: #0e2a1f; --cs-brand-soft: #eaf3e6; --cs-brand-line: #cfe0c9;
+  --cs-gold: #c99a3e; --cs-gold-soft: #f6ecd2;
+  --cs-ink: #1b231d; --cs-muted: #6b6f60; --cs-line: #e7e0cf; --cs-bg: #f6f2e8;
+  --cs-shadow: 0 1px 0 rgba(255,255,255,.7) inset, 0 1px 2px rgba(40,32,10,.05), 0 14px 32px -18px rgba(40,32,10,.22);
+  --cs-shadow-lift: 0 1px 2px rgba(40,32,10,.06), 0 26px 50px -22px rgba(14,42,31,.35);
+  --cs-hero: radial-gradient(900px 420px at 100% 0%, rgba(201,154,62,.38), transparent 60%),
+             radial-gradient(700px 380px at 0% 100%, rgba(47,148,97,.35), transparent 60%),
+             linear-gradient(135deg, #0b2219 0%, #123b2b 55%, #1a4d36 100%);
+}
+:root.dark { --app-bg:#0c1712; --surface:#13241c; --ink:#eef0e6; --csm:#a3ab98; --line:#24392e; --brand:#7fcf9f; --cs-line:#24392e; --cs-ink:#eef0e6; --cs-bg:#0c1712; }
+
+body { font-family: var(--font-sans) !important; font-feature-settings: "ss01", "cv11"; }
+
+/* Warm paper backdrop with soft field-light glows */
+.app-shell {
+  background:
+    radial-gradient(1100px 520px at 92% -8%, rgba(201,154,62,.16), transparent 60%),
+    radial-gradient(900px 600px at -10% 30%, rgba(47,148,97,.10), transparent 60%),
+    var(--cs-bg) !important;
+}
+
+/* Editorial serif headings — the single biggest jump in perceived quality */
+.app-content h1, .app-content h2, .app-header h1, .app-header h2,
+.cs-display, .landing-root h1, .landing-root h2 {
+  font-family: var(--font-display) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.025em !important;
+  font-optical-sizing: auto;
+}
+.app-content h3 { letter-spacing: -0.01em; font-weight: 700; }
+
+/* Hero banners: deep field at dusk with gold rim light + grain */
+.app-shell main .hero-navy-card, .app-shell main .hero-forest-card,
+.app-shell main [class*="from-blue-950"],
+.app-shell main :is([class*="from-[#06291d]"], [class*="from-[#0f392b]"], [class*="from-[#0b2b1f]"]) {
+  background: var(--cs-hero) !important;
+  box-shadow: 0 30px 60px -30px rgba(14,42,31,.7), inset 0 1px 0 rgba(255,255,255,.08) !important;
+  border: 1px solid rgba(226,180,83,.22) !important;
+}
+.app-shell main .hero-navy-card::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35; mix-blend-mode: overlay; animation: none;
+  width: auto; height: auto; top: 0; right: 0; border-radius: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.5'/></svg>");
+}
+.app-shell main .hero-navy-card :is(p, span, label) { color: #efe6cf; }
+.app-shell main .hero-navy-card h1, .app-shell main .hero-navy-card h2 { color: #fffaf0 !important; }
+
+/* Cards: warm paper, hairline border, lift on hover */
+.app-content :is([class~="rounded-2xl"], [class~="rounded-3xl"])[class*="border"]:not(.hero-navy-card):not([class*="from-"]) {
+  background-color: var(--surface);
+  box-shadow: var(--cs-shadow);
+  transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease, border-color .25s ease;
+}
+.app-content :is([class~="rounded-2xl"], [class~="rounded-3xl"])[class*="border"]:not(.hero-navy-card):not([class*="from-"]):hover {
+  transform: translateY(-2px);
+  box-shadow: var(--cs-shadow-lift);
+  border-color: #d8ccaf;
+}
+.app-shell main .bg-white { background: var(--surface) !important; }
+
+/* Primary buttons: forest with gold glint */
+.app-shell :is([class~="bg-blue-600"], [class~="bg-indigo-600"], [class~="bg-emerald-600"]):is(button, a) {
+  background-image: linear-gradient(180deg, rgba(255,255,255,.12), transparent) !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.25) inset, 0 10px 20px -10px rgba(31,122,77,.7);
+}
+.app-shell :is([class~="bg-violet-600"], [class~="bg-purple-600"], [class~="bg-amber-500"]):is(button, a) {
+  box-shadow: 0 1px 0 rgba(255,255,255,.3) inset, 0 10px 20px -10px rgba(169,118,31,.7);
+}
+.app-shell :is([class*="from-blue-600"], [class*="from-indigo-600"], [class*="from-violet-600"]) {
+  background-image: linear-gradient(135deg, #1f7a4d 0%, #2f9461 50%, #c99a3e 100%) !important;
+}
+
+/* Sidebar: dark pine with gold active rail */
+.enterprise-sidebar, .enterprise-sidebar > div:first-child > div:first-child {
+  background: linear-gradient(180deg, #0c1f17 0%, #0f2a1f 100%) !important;
+  color: #e9e4d4 !important; border-color: rgba(226,180,83,.12) !important;
+}
+.enterprise-sidebar :is(.text-slate-900, .text-slate-800, .text-slate-700) { color: #f5efdf !important; }
+.enterprise-sidebar :is(.text-slate-500, .text-slate-400, .text-slate-600) { color: #93a08e !important; }
+.enterprise-sidebar .enterprise-nav-item { color: #b9c2b2 !important; border: 1px solid transparent; }
+.enterprise-sidebar .enterprise-nav-item:hover { background: rgba(255,255,255,.05) !important; color: #fff !important; }
+.enterprise-sidebar .enterprise-nav-item.active {
+  background: linear-gradient(90deg, rgba(201,154,62,.22), rgba(201,154,62,.04)) !important;
+  color: #f6e3b4 !important; border-color: rgba(226,180,83,.3) !important;
+}
+.enterprise-sidebar .enterprise-nav-item.active::before { background: #e2b453 !important; box-shadow: 0 0 12px #e2b453; }
+.enterprise-sidebar :is(.bg-white, .bg-slate-50, .bg-slate-100) { background: rgba(255,255,255,.05) !important; border-color: rgba(255,255,255,.08) !important; }
+
+/* Header: frosted cream glass */
+.app-header {
+  background: color-mix(in srgb, #fffdf8 78%, transparent) !important;
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid var(--cs-line) !important;
+}
+.app-footer { background: transparent !important; }
+
+/* Inputs */
+.app-shell main :is(input, select, textarea) { background: #fffdf8; border-color: var(--cs-line); }
+.app-shell main :is(input, select, textarea):focus { border-color: #2f9461 !important; box-shadow: 0 0 0 4px rgba(47,148,97,.15) !important; outline: none; }
+
+/* Numbers feel like instruments */
+.app-content :is([class~="text-3xl"], [class~="text-4xl"], [class~="text-5xl"])[class*="font-"] { font-variant-numeric: tabular-nums; }
+
+/* Staggered entrance for page sections */
+@media (prefers-reduced-motion: no-preference) {
+  .app-content > * > * { animation: cs-rise .6s cubic-bezier(.2,.7,.2,1) both; }
+  .app-content > * > *:nth-child(2) { animation-delay: .06s; }
+  .app-content > * > *:nth-child(3) { animation-delay: .12s; }
+  .app-content > * > *:nth-child(4) { animation-delay: .18s; }
+  .app-content > * > *:nth-child(n+5) { animation-delay: .24s; }
+}
+@keyframes cs-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+::selection { background: #e2b453; color: #0e2a1f; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #d8ccaf; border-radius: 10px; border: 2px solid var(--cs-bg); }
+
+/* Loading splash */
+.cs-splash { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 14px; background: #0b2219; color: #f6e3b4; font-family: var(--font-display); font-size: 1.25rem; letter-spacing: -.01em; }
+.cs-splash-mark { width: 44px; height: 44px; border-radius: 14px; border: 2px solid #e2b453; border-top-color: transparent; animation: spin 1s linear infinite; }
+
+/* ---------- Landing page ---------- */
+.landing-root { background: #07130e !important; position: relative; }
+.landing-root > .fixed.inset-0 { display: none; }
+.landing-hero-photo { position: absolute; inset: 0 0 auto 0; height: 100vh; min-height: 760px; z-index: 0; overflow: hidden; }
+.landing-hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; transform: scale(1.06); animation: cs-kenburns 22s ease-out forwards; }
+.landing-hero-photo::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(7,19,14,.55) 0%, rgba(7,19,14,.35) 35%, rgba(7,19,14,.85) 78%, #07130e 100%); }
+@keyframes cs-kenburns { to { transform: scale(1); } }
+.landing-root header { background: rgba(7,19,14,.45) !important; border-color: rgba(226,180,83,.15) !important; }
+.landing-hero h1 { font-size: clamp(2.8rem, 7.5vw, 6.2rem) !important; line-height: 1 !important; text-shadow: 0 4px 40px rgba(0,0,0,.4); }
+.landing-hero h1 span { background-image: linear-gradient(90deg, #f6e3b4, #e2b453 45%, #c99a3e) !important; font-style: italic; }
+.landing-hero > div > p { color: #efe6cf !important; text-shadow: 0 2px 20px rgba(0,0,0,.5); }
+.landing-root section { position: relative; z-index: 1; }
+.landing-root :is([class*="bg-[#0b1222]"], [class*="bg-slate-900"]) { background-color: rgba(14,36,27,.72) !important; border-color: rgba(226,180,83,.16) !important; }
+.landing-root [class*="rounded-2xl"][class*="border"], .landing-root [class*="rounded-3xl"][class*="border"] { transition: transform .3s cubic-bezier(.2,.7,.2,1), border-color .3s; }
+.landing-root [class*="rounded-2xl"][class*="border"]:hover, .landing-root [class*="rounded-3xl"][class*="border"]:hover { border-color: rgba(226,180,83,.45) !important; }
+.app-shell main .hero-navy-card span[class*="bg-rose-500/"] { background: rgba(244,63,94,.85) !important; color: #fff !important; border-color: transparent !important; }
+.app-shell main .hero-navy-card span[class*="bg-amber-500/"], .app-shell main .hero-navy-card span[class*="bg-emerald-500/"] { color: #fff7e0 !important; }
+.app-header button[class*="bg-blue-50"] span { color: #164a35 !important; }
